@@ -74,7 +74,7 @@ curl -X POST http://localhost:8080/api/v1/contentdata \
   }'
 ```
 
-This gives the route an empty content tree ready for child nodes. See [content trees](/docs/building-content/content-trees) for details on building out the tree.
+This gives the route an empty content tree ready for child nodes. See [Creating Content](/docs/building-content/creating-content) for details on building out the tree.
 
 ## Manage routes
 
